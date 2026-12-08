@@ -1,0 +1,241 @@
+body{
+margin: 0;
+font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; /*шрифт*/
+}
+.navbar{
+width: 100%; /*ширина элемента*/
+height: 60px; /*высота жлемента*/
+background: rgb(255, 249, 162);
+display: flex; /*адаптивное отображение + горизонтальное отображение по умолчанию*/
+align-items: center; /*вертикальное вырвнивание по центру*/
+justify-content: space-between; /*расположить элементы на равном расстоянии между друг другом*/
+}
+.navbar a{ /* а - выбирает всё*/
+color: white;
+text-decoration: none; /*убрал декорацию ссылок*/
+color: black;
+cursor: pointer; /* курсор в виде руки*/
+}
+.logo{
+height: 100%;
+width: 150px;
+}
+.nav-links{
+display: flex;
+gap: 20px; /* расстояние между ссылками*/
+}
+.nav-links a:hover{ /* hover - при наведении */
+opacity: 0.7;
+}
+.avatar{
+height: 100%;
+width: 100%;
+}
+.profile-btn{
+height: 100%;
+width: 20%;
+border-radius: 50%;
+border: 6px solid rgb(0, 255, 51);
+}
+.maindiv0{
+display: flex;
+flex-direction: column;
+gap: 30px;
+}
+.card0{
+display: flex; /* адаптивное отображение + горизонтальное отображенре по умолчанию*/
+gap: 17px; /* расстояние между */
+width: 100%;
+max-width: 1000px; /* максимальная ширина*/
+background: rgb(0, 195, 255);
+padding: 25px;  /* внутренние отступы*/
+border-radius: 12px; /* скруглённые углы*/
+box-shadow: 0 5px 12px rgba(0,0,0,0.1); /*лёгкая тень*/
+}
+.img0{
+max-width: 300px; /* максимальная широта */
+max-height: 300px; /* максимальная высота */
+object-fit: cover; /* картинка не сплющится а обрежется по краям*/
+border-radius: 20px; /*скругление*/
+flex-shrink: 0; /* запрещает картинке сжиматься, если экран маленький*/
+}
+.contentincard0{
+flex-direction: column;
+justify-content: center;
+background-color: rgb(255, 0, 0)
+}
+.contentincard0 button{
+padding: 20px 40px;
+border: none;
+background-color: blue;
+border-radius: 40px;
+cursor: pointer;
+font-size: larger;
+transition: background-color 0.3s;
+}
+.contentincard0 button:hover{
+background-color: aquamarine;
+}
+.card1{
+display: flex;
+gap: 14px;
+width: 100%;
+max-width: 1000px;
+background: rgb(0, 195, 255);
+padding: 15px;
+border-radius: 50px;
+}
+.vidosipikchi{
+display: flex;
+flex-direction: column;
+gap: 15px;
+flex-shrink: 0; /* запрещаеsм жтой колонке сдиматься */
+}
+.burger{
+    display: none; /*убрат отображение элемента не удаляя его*/
+    color: black;
+
+}
+.vidos{
+height: 108px;
+width: 192px;
+object-fit: cover; /*не сплющится а обрежется по краям*/
+flex-shrink: 0; /* запрещаем сжиматься */
+border-radius: 10px;
+flex-direction: column;
+}
+.pikchi{
+display: flex;
+flex-direction: row;
+max-height: 50px;
+width: 100px;
+max-width: 100px;
+border-radius: 20px;
+gap: 15px;
+}
+.contentincard1{
+justify-content: center;
+}
+
+/*-----------------------мобильная адаптация-----------------------*/
+
+/*изменения стилей конкретно под размер экрана до 600px*/
+@media (max-width: 600px){
+    .burger{ 
+        display: block;/*возращаем стандартное изображение элемента*/
+        color: black;
+        font-size: 20px;
+    }
+    nav, .nav-links, .profile-btn{
+        display: none;
+    }
+    header{
+        width: 80%;
+        padding: 0 10%;
+    }
+    .maindiv0{
+        width: 80%;
+        padding: 0 10%;
+    }
+    h1{
+        font-size: 45px;
+        text-align: center;
+    }
+    .card0{
+        display: flex;
+        flex-direction: column;
+    }
+    .contentincard0 > p{
+        text-align: center;
+    }
+    button{
+        flex-direction: column;
+        width: 100%;
+        font-size: 20px;
+    }
+    .maindiv1{
+        width: 80%;
+        padding: 0 10%;
+        flex-direction: column;
+    }
+    .card1{
+        flex-direction: column;
+    }
+    .contentincard1 > p{
+        text-align: center;
+        flex-direction: column;
+    }
+    .pikchi{
+        max-width: 80%;
+        flex-direction: row;
+    }
+}
+/*до 600 пх для телефона*/
+@media (max-width: 900px){
+    .burger{ 
+        display: block;/*возращаем стандартное изображение элемента*/
+        color: black;
+        font-size: 22px;
+    }
+    nav, .nav-links, .profile-btn{
+        display: none;
+    }
+    header{
+        width: 80%;
+        padding: 0 10%;
+    }
+    .maindiv0{
+        width: 80%;
+        padding: 0 10%;
+    }
+    h1{
+        font-size: 47px;
+        text-align: center;
+    }
+    .card0{
+        display: flex;
+        flex-direction: column;
+    }
+    .contentincard0 > p{
+        text-align: center;
+    }
+    button{
+        flex-direction: column;
+        width: 100%;
+        font-size: 22px;
+    }
+    .maindiv1{
+        width: 80%;
+        padding: 0 10%;
+        display: flex;
+        flex-direction: column;
+    }
+    .card1{
+        display: flex;
+        flex-direction: column;
+    }
+    .contentincard1{
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+
+    }
+}
+/*от 601пх до 900пх для планшетов*/
+@media (max-width: 1200px){
+
+}
+/*от 901пх до 1200пх для хз кого*/
+@media (max-width: 1920px){
+
+}
+/*от 1201пх до 1920пх для пк*/
+@media (max-width: 1200px){
+
+}
+@media (min-width: 1440px){
+
+}
+@media (min-width: 2480px){
+
+}
